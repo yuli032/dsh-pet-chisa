@@ -36,7 +36,7 @@
 
 ```sh
 # 从本仓库源码安装（clone → 构建 → 装进 profile）
-git clone https://github.com/chisa-pet/dsh-pet-chisa.git
+git clone https://github.com/yuli032/dsh-pet-chisa.git
 cd dsh-pet-chisa
 npm install
 npm run build

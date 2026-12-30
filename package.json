@@ -14,13 +14,13 @@
     "cordis",
     "react"
   ],
-  "homepage": "https://github.com/chisa-pet/dsh-pet-chisa#readme",
+  "homepage": "https://github.com/yuli032/dsh-pet-chisa#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chisa-pet/dsh-pet-chisa.git"
+    "url": "git+https://github.com/yuli032/dsh-pet-chisa.git"
   },
   "bugs": {
-    "url": "https://github.com/chisa-pet/dsh-pet-chisa/issues"
+    "url": "https://github.com/yuli032/dsh-pet-chisa/issues"
   },
   "_comment": [
     "=============== dsh-pet-chisa 包清单说明 ===============",

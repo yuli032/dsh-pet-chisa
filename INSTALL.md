@@ -21,7 +21,7 @@ dsh --version   # 验证 dsh 命令可用
 
 ## 方式一：应用内「插件管理」（桌面应用）
 
-直接打开应用内「插件管理」页，在安装框里填 `github:chisa-pet/dsh-pet-chisa`，不用开终端。需要在终端里操作插件时，用桌面应用自带的那份 CLI。
+直接打开应用内「插件管理」页，在安装框里填 `github:yuli032/dsh-pet-chisa`，不用开终端。需要在终端里操作插件时，用桌面应用自带的那份 CLI。
 
 ## 方式二：命令行（`dsh web` 与桌面应用）
 
@@ -34,10 +34,10 @@ dsh --version   # 验证 dsh 命令可用
 
 ```sh
 # dsh web
-dsh plugin --profile web add github:chisa-pet/dsh-pet-chisa
+dsh plugin --profile web add github:yuli032/dsh-pet-chisa
 
 # 桌面应用（Electron 版）
-dsh plugin --profile desktop add github:chisa-pet/dsh-pet-chisa
+dsh plugin --profile desktop add github:yuli032/dsh-pet-chisa
 ```
 
 > **兼容性**：本插件当前在 dsh **`0.2.2-rc.5`** 下开发并测试（`dsh --version` 可查看你的版本）。建议使用相同版本；其他版本如遇问题欢迎反馈。
@@ -48,7 +48,7 @@ dsh plugin --profile desktop add github:chisa-pet/dsh-pet-chisa
 
 ```sh
 # ① clone 本仓库，进入插件目录
-git clone https://github.com/chisa-pet/dsh-pet-chisa.git
+git clone https://github.com/yuli032/dsh-pet-chisa.git
 cd dsh-pet-chisa
 
 # ② 安装依赖
